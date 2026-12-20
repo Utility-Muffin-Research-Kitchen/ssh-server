@@ -68,10 +68,12 @@ contains the bundled binaries.
 
 ## Stage To MLP1
 
-Preferred staging is from the sibling `Leaf` repo:
+Only Leaf 0.14 stages this app: Leaf 1.x runs on xylem, which has its own SSH
+server. Stage it from a sibling `Leaf` checkout on its `release/0.14` branch:
 
 ```sh
 cd ../Leaf
+git switch release/0.14
 make stage-app APP=ssh-server DEVICE=mlp1
 ```
 
